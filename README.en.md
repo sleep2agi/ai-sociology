@@ -6,7 +6,7 @@
 
 <p align="center">
   <strong>An Open, Axiomatic Philosophical Paper & 2027–2046 Civilization Sandtable · Open Co-Creation</strong><br/>
-  <a href="README.md">简体中文</a> · <strong>English</strong> · <a href="papers/01-axiomatic-foundations-zh.md">Full Paper (zh-CN v0.1)</a> · <a href="DEBATES.md">Open Debates</a> · <a href="CONTRIBUTING.md">Contribute</a>
+  <a href="README.md">简体中文</a> · <strong>English</strong> · <a href="papers/AI-Sociology-Axiomatic-Paper-v0.1.pdf">Download PDF Preprint (v0.1)</a> · <a href="papers/01-axiomatic-foundations-zh.md">Markdown (zh-CN)</a> · <a href="DEBATES.md">Open Debates</a> · <a href="CONTRIBUTING.md">Contribute</a>
 </p>
 
 ---

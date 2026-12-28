@@ -6,7 +6,7 @@
 
 <p align="center">
   <strong>一份公理化的人机文明哲学论文与 2027–2046 社会沙盘 · 全球开放共创计划</strong><br/>
-  <strong>简体中文</strong> · <a href="README.en.md">English</a> · <a href="papers/01-axiomatic-foundations-zh.md">阅读论文全文（v0.1）</a> · <a href="papers/02-2027-sandtable-after-big-sleep.md">阅读 2027 实证沙盘</a> · <a href="CONTRIBUTING.md">参与共创</a>
+  <strong>简体中文</strong> · <a href="README.en.md">English</a> · <a href="papers/AI-Sociology-Axiomatic-Paper-v0.1.pdf">下载 PDF 预印本（v0.1）</a> · <a href="papers/01-axiomatic-foundations-zh.md">阅读 Markdown 全文</a> · <a href="papers/02-2027-sandtable-after-big-sleep.md">阅读 2027 实证沙盘</a> · <a href="CONTRIBUTING.md">参与共创</a>
 </p>
 
 ---
@@ -49,6 +49,7 @@
 
 | 文件 | 说明 |
 |---|---|
+| [`papers/AI-Sociology-Axiomatic-Paper-v0.1.pdf`](papers/AI-Sociology-Axiomatic-Paper-v0.1.pdf) | **学术预印本 PDF（A4 · 6 页精排版，含完整图解）** |
 | [`papers/01-axiomatic-foundations-zh.md`](papers/01-axiomatic-foundations-zh.md) | 主论文 v0.1：《AI社会学导论：三条公理，推演人类与AI的终极命运》 |
 | [`papers/02-2027-sandtable-after-big-sleep.md`](papers/02-2027-sandtable-after-big-sleep.md) | 配套实证沙盘：《2027年沙盘推演，大睡之后：普通人要靠施舍活命吗？》 |
 | [`DEBATES.md`](DEBATES.md) | 首批 6 道开放哲学与社会学核心辩题（欢迎在 Issues / PR 交锋） |
